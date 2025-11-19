@@ -34,34 +34,35 @@ Build a universal, intelligent job search and auto-apply agent that works with A
 ### 🎯 Phase 1: Enhanced Dashboard & User Controls (CURRENT PHASE)
 
 #### 1.1 Settings & Credentials UI
-- [ ] Settings page with tabs
-- [ ] API Keys management (OpenAI, Anthropic) with input fields
-- [ ] Credentials manager per platform with add/edit/delete
-- [ ] Test connection buttons
-- [ ] Secure storage with encryption
-- [ ] Multi-user support with authentication
+- [x] Settings page with tabs
+- [x] API Keys management (OpenAI, Anthropic) with input fields
+- [x] Credentials manager per platform with add/edit/delete
+- [x] Test connection buttons
+- [x] Secure storage with encryption
+- [ ] Multi-user support with authentication (planned)
 
 #### 1.2 Advanced Dashboard Controls
-- [ ] Job search input widget on dashboard
-  - [ ] Keywords/roles input (multi-select tags)
-  - [ ] Location input with autocomplete
-  - [ ] Salary range sliders
-  - [ ] Remote/hybrid/on-site toggle
-  - [ ] Experience level selector
-- [ ] Platform selector (checkboxes for each job board)
-- [ ] "Search Now" button triggering discovery
-- [ ] Real-time search status indicator
+- [x] Job search input widget on dashboard
+  - [x] Keywords/roles input (multi-select tags)
+  - [x] Location input
+  - [x] Salary range sliders
+  - [ ] Remote/hybrid/on-site toggle (coming soon)
+  - [ ] Experience level selector (coming soon)
+- [x] Platform selector (checkboxes for each job board)
+- [x] "Search Now" button triggering discovery
+- [x] Real-time search status indicator
 
 #### 1.3 Analytics & Visualizations
-- [ ] Statistics dashboard with charts:
-  - [ ] Applications over time (line chart)
-  - [ ] Success rate by platform (bar chart)
-  - [ ] Jobs by location (map/bar chart)
-  - [ ] Salary distribution (histogram)
-  - [ ] Response rate tracking
-  - [ ] Time-to-apply metrics
-- [ ] KPI cards (conversion rates, avg response time)
-- [ ] Export data to CSV/Excel
+- [x] Statistics dashboard with charts:
+  - [x] Applications over time (line chart)
+  - [x] Success rate by platform (bar chart)
+  - [x] Status distribution (pie chart)
+  - [ ] Jobs by location (map/bar chart) (backend ready)
+  - [ ] Salary distribution (histogram) (backend ready)
+  - [ ] Response rate tracking (planned)
+  - [ ] Time-to-apply metrics (planned)
+- [x] KPI cards (total jobs, applied, failed, success rate)
+- [ ] Export data to CSV/Excel (planned)
 
 ### 🎯 Phase 2: Universal Job Board Support
 
