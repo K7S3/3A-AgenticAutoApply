@@ -3,6 +3,7 @@ import Home from './pages/Home'
 import JobsTable from './pages/JobsTable'
 import JobDetail from './pages/JobDetail'
 import Profile from './pages/Profile'
+import Settings from './pages/Settings'
 
 function App() {
   return (
@@ -37,6 +38,12 @@ function App() {
                   >
                     Profile
                   </Link>
+                  <Link
+                    to="/settings"
+                    className="inline-flex items-center px-1 pt-1 text-sm font-medium text-gray-500 hover:text-gray-900"
+                  >
+                    Settings
+                  </Link>
                 </div>
               </div>
             </div>
@@ -50,6 +57,7 @@ function App() {
             <Route path="/jobs" element={<JobsTable />} />
             <Route path="/jobs/:id" element={<JobDetail />} />
             <Route path="/profile" element={<Profile />} />
+            <Route path="/settings" element={<Settings />} />
           </Routes>
         </main>
       </div>

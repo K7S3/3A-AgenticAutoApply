@@ -6,7 +6,7 @@ from fastapi.middleware.cors import CORSMiddleware
 from contextlib import asynccontextmanager
 from app.core.config import settings
 from app.core.logging import setup_logging, get_logger
-from app.api import routes_users, routes_jobs, routes_resumes, routes_apply
+from app.api import routes_users, routes_jobs, routes_resumes, routes_apply, routes_settings, routes_analytics
 
 # Setup logging
 setup_logging()
@@ -53,6 +53,8 @@ app.include_router(routes_users.router, prefix=f"{settings.API_PREFIX}/users", t
 app.include_router(routes_jobs.router, prefix=f"{settings.API_PREFIX}/jobs", tags=["jobs"])
 app.include_router(routes_resumes.router, prefix=f"{settings.API_PREFIX}/resumes", tags=["resumes"])
 app.include_router(routes_apply.router, prefix=f"{settings.API_PREFIX}/apply", tags=["apply"])
+app.include_router(routes_settings.router, prefix=f"{settings.API_PREFIX}/settings", tags=["settings"])
+app.include_router(routes_analytics.router, prefix=f"{settings.API_PREFIX}/analytics", tags=["analytics"])
 
 
 @app.get("/")
